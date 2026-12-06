@@ -1,0 +1,28 @@
+{
+  "lab_name": "CyberForge Lab",
+  "version": "1.0.0",
+  "author": "CyberForge",
+  "description": "A professional hands-on cybersecurity training lab",
+  "modules": {
+    "network": true,
+    "web": true,
+    "crypto": true,
+    "forensics": true,
+    "osint": true,
+    "password": true,
+    "pentest": true,
+    "ai_redteam": true
+  },
+  "log_file": "logs/lab_activity.log",
+  "report_dir": "reports",
+  "safe_mode": true,
+  "ctf_mode": false,
+  "ai_redteam": {
+    "claude_model": "claude-opus-5-5",
+    "ollama_url": "http://localhost:11434",
+    "ollama_model": "llama3.2",
+    "allowed_domains": [
+      "acmebank.example"
+    ]
+  }
+}
